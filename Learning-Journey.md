@@ -10,4 +10,9 @@ Walked through tutorials to get introduced to Neo4j concepts related to graph da
 ### Setup api with Neo4j Sandbox 
 1. Created a sandbox at [https://sandbox.neo4j.com/](https://sandbox.neo4j.com/) and grabbed required credentials
 2. Set up a 'hello world' database and query in server app
+
 Worked through documentation for ['Getting Started with Neo4j and Flask'](https://neo4j.com/developer/python-movie-app/)
+
+# Introduce test and initial endpoints
+
+Continue to reference documentation for ['Getting Started with Neo4j and Flask'](https://neo4j.com/developer/python-movie-app/)
