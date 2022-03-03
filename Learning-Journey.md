@@ -18,4 +18,4 @@ Worked through documentation for ['Getting Started with Neo4j and Flask'](https:
 Continue to reference documentation for ['Getting Started with Neo4j and Flask'](https://neo4j.com/developer/python-movie-app/)
 
 ## Pivot database strategy
-February 26, 2022 - Reflected that maybe appetite for learning is greater than capacity to learn and deliver for self at this time; wanting to learn a new domain (astrology) and different type of database (graph db). So for the time being, pivoting to get MVP up and running with a RDMS (Postgres). Then re-assess need/desire/find use case to incorporate a NoSQL db. This will help minimize some getting started overhead. Kudos for exploring and doing the tutorials!
+_February 26, 2022_ - Reflected that maybe appetite for learning is greater than capacity to learn and deliver for self at this time; wanting to learn a new domain (astrology) and different type of database (graph db). So for the time being, pivoting to get MVP up and running with a RDMS (Postgres). Then re-assess need/desire/find use case to incorporate a NoSQL db. This will help minimize some getting started overhead. Kudos for exploring and doing the tutorials!
