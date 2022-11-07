@@ -19,3 +19,6 @@ Continue to reference documentation for ['Getting Started with Neo4j and Flask']
 
 ## Pivot database strategy
 _February 26, 2022_ - Reflected that maybe appetite for learning is greater than time in a day needed deliver for self at this time. Wanting to learn a new domain (astrology), get better in Python/Flask, AND different type of database (graph db) may be too much all at once. So for the time being, pivoting to get MVP up and running with a RDMS (Postgres). Then re-assess need/desire/find use case to incorporate a NoSQL db. This will help minimize some getting started overhead. Kudos for exploring and doing the tutorials! 🌺
+
+## Introducing PostgreSQL database in Flask app
+Referenced for setup DigitalOcean post ['How to use a PostgreSQL Database in a Flask Application'](https://www.digitalocean.com/community/tutorials/how-to-use-a-postgresql-database-in-a-flask-application)
