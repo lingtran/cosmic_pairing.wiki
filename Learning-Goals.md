@@ -1,4 +1,3 @@
-# Learning goals
 * Accessibility
 * Implement matching algorithm
 * React and Python
