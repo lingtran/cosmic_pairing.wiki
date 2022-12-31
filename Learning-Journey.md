@@ -1,10 +1,4 @@
-# Learning goals
-* Accessibility
-* Implement matching algorithm
-* React and Python
-* Build a Progressive Web App
-
-# Getting Started - Iteration 0
+Getting Started - Iteration 0
 ## Tutorials 
 ### Create project scaffold with client and server separations
 Worked through the tutorial for ['Developing a Single Page App with Flask and Vue.js'](https://testdriven.io/blog/developing-a-single-page-app-with-flask-and-vuejs/)
