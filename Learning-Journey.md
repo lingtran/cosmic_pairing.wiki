@@ -2,7 +2,7 @@
 * Accessibility
 * Implement matching algorithm
 * React and Python
-* Making progressive web app
+* Build a Progressive Web App
 
 # Getting Started - Iteration 0
 ## Tutorials 
