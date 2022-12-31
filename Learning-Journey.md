@@ -1,3 +1,9 @@
+# Learning goals
+* Accessibility
+* Implement matching algorithm
+* React and Python
+* Making progressive web app
+
 # Getting Started - Iteration 0
 ## Tutorials 
 ### Create project scaffold with client and server separations
@@ -22,3 +28,6 @@ _February 26, 2022_ - Reflected that maybe appetite for learning is greater than
 
 ## Introducing PostgreSQL database in Flask app
 Referenced for setup DigitalOcean post ['How to use a PostgreSQL Database in a Flask Application'](https://www.digitalocean.com/community/tutorials/how-to-use-a-postgresql-database-in-a-flask-application)
+
+## Pivot front-end strategy
+_December 2022_ - Continue reflection that appetite for learning remains still larger than time allows. So rather than learning a super new framework, decided to pivot to React with Typescript, a front-end framework that I'm familiar enough with to get up to speed more quickly, but new enough to still be interesting. ([Setup resource here](https://create-react-app.dev/docs/getting-started/)) An additional setup made pertained to putting accessibility first. [Opted in to make a progressive web app](https://create-react-app.dev/docs/making-a-progressive-web-app/) and use [Joy UI](https://mui.com/joy-ui/getting-started/overview)(components library).
