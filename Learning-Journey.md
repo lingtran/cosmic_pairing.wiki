@@ -27,3 +27,6 @@ Referenced for setup DigitalOcean post ['How to use a PostgreSQL Database in a F
 _December 2022_ - Continue reflection that appetite for learning remains still larger than time allows. So rather than learning a super new framework, decided to pivot to React with Typescript, a front-end framework that I'm familiar enough with to get up to speed more quickly, but new enough to still be interesting. ([Setup resource here](https://create-react-app.dev/docs/getting-started/)) An additional setup made pertained to putting accessibility first. [Opted in to make a progressive web app](https://create-react-app.dev/docs/making-a-progressive-web-app/) and use [Joy UI](https://mui.com/joy-ui/getting-started/overview)(components library).
 
 * Did not create app with PWA template. Had to migrate. Referenced [this tutorial](https://engineering.99x.io/converting-react-app-into-a-pwa-43a247c35886).
+
+## Pivot back-end strategy
+_August 2023_ - Pivot to Rails backend to get reacquainted with framework given day job uses it. Want to level up and deepen understanding of it.
