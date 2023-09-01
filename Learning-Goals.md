@@ -1,4 +1,4 @@
 * Accessibility
 * Implement matching algorithm
-* React and Python
+* React and Ruby
 * Build a Progressive Web App
