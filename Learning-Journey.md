@@ -31,6 +31,6 @@ _December 2022_ - Continue reflection that appetite for learning remains still l
 ## Pivot back-end strategy
 _August 2023_ - Pivot to Rails backend to get reacquainted with framework given day job uses it. Want to level up and deepen understanding of it.
 * [Rails guide](https://guides.rubyonrails.org/v5.0/getting_started.html)
- * [Rails API-only](https://guides.rubyonrails.org/api_app.html_
+  * [Rails API-only](https://guides.rubyonrails.org/api_app.html)
 * Considering this: `react-rails` gem [github](https://github.com/reactjs/react-rails#get-started-with-shakapacker)
 * Considering [this approach]https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend)
